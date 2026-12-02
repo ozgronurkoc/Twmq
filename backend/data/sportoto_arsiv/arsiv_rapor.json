@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-24 18:45",
+ "generated_at": "2026-12-02 04:13",
  "source": "sportoto.gov.tr resmi arsivi (webapi.sportoto.gov.tr) — RESMI KAYNAK",
  "seasons": {
   "2021_22": {
@@ -34,16 +34,16 @@
   },
   "2026_27": {
    "season": "2026/2027",
-   "weeks": 17,
-   "with_payout": 16,
-   "with_bulletin_image": 17
+   "weeks": 20,
+   "with_payout": 18,
+   "with_bulletin_image": 20
   }
  },
  "totals": {
-  "weeks": 238,
-  "with_payout": 237,
-  "with_bulletin_image": 237,
-  "with_warnings": 17
+  "weeks": 241,
+  "with_payout": 239,
+  "with_bulletin_image": 240,
+  "with_warnings": 19
  },
  "limits": [
   "Mac listesi ve 1/0/2 dizisi bu kaynakta YOK; yalnizca bulten gorseli var.",

@@ -2,19 +2,33 @@
  "meta": {
   "season": "2026/2027",
   "season_key": "2026_27",
-  "weeks": 17,
-  "weeks_with_payout": 16,
+  "weeks": 20,
+  "weeks_with_payout": 18,
   "source": "sportoto.gov.tr resmi arsivi (webapi.sportoto.gov.tr) — RESMI KAYNAK",
   "source_endpoints": [
    "GET /api/GameRound",
    "GET /api/GameResult/GetGameResultByGameRoundId?id=<gameRoundId>"
   ],
-  "fetched_at": "2026-11-24 18:45",
+  "fetched_at": "2026-12-02 04:13",
   "contains": "hafta kaydi + IKRAMIYE tablosu",
   "close_date_note": "`close_date` KUPON KAPANISIDIR, haftanin bitisi degil. Olculdu: 2025/26'nin 41 haftasinin 41'inde bu tarih haftanin ILK macinin gunune esit. `st_history_2025_26.json`in ayni adli alani ise haftanin SON macina denk duser ve 1-4 gun sonradir; iki alan celismiyor, farkli seyleri olcuyor.",
   "does_not_contain": "15 maclik liste ve 1/0/2 dizisi YOK — resmi ucta mac listesi yalnizca bulten GORSELI olarak var (bulletin_image). Kupon dizisi icin st_history veri setine bakilir."
  },
  "weeks": [
+  {
+   "week": 20,
+   "name": "20. Hafta",
+   "season": "2026/2027",
+   "game_round_id": 1547,
+   "close_date": null,
+   "is_published": false,
+   "payout": null,
+   "bulletin_image": {
+    "name": "spor-toto-20-oyun-pro-qo6gdpsr.jpeg",
+    "url": "https://webapi.sportoto.gov.tr/image/spor-toto-20-oyun-pro-qo6gdpsr.jpeg"
+   },
+   "data_warnings": []
+  },
   {
    "week": null,
    "name": "9. Oyun Programı",
@@ -353,12 +367,96 @@
   },
   {
    "week": null,
+   "name": "19. Oyun Programı",
+   "season": "2026/2027",
+   "game_round_id": 1546,
+   "close_date": "2026-12-01 22:40",
+   "is_published": true,
+   "payout": null,
+   "bulletin_image": {
+    "name": "1001588282-143yqhfg.jpg",
+    "url": "https://webapi.sportoto.gov.tr/image/1001588282-143yqhfg.jpg"
+   },
+   "data_warnings": [
+    "hafta numarasi ad'dan cikarilamadi: '19. Oyun Programı' — week null birakildi"
+   ]
+  },
+  {
+   "week": null,
+   "name": "18. Oyun Programı",
+   "season": "2026/2027",
+   "game_round_id": 1545,
+   "close_date": "2026-11-27 19:55",
+   "is_published": true,
+   "payout": {
+    "currency": "TRY",
+    "tiers": [
+     {
+      "correct": 15,
+      "winners": 0,
+      "prize": 37634106.02
+     },
+     {
+      "correct": 14,
+      "winners": 17,
+      "prize": 885508.37
+     },
+     {
+      "correct": 13,
+      "winners": 337,
+      "prize": 42187.91
+     },
+     {
+      "correct": 12,
+      "winners": 3659,
+      "prize": 4571.26
+     }
+    ],
+    "description": "Tebrikler",
+    "close_date": "2026-11-27 19:55"
+   },
+   "bulletin_image": {
+    "name": "spor-toto-listesi-18-hafta-ibuajzeh.jpg",
+    "url": "https://webapi.sportoto.gov.tr/image/spor-toto-listesi-18-hafta-ibuajzeh.jpg"
+   },
+   "data_warnings": [
+    "hafta numarasi ad'dan cikarilamadi: '18. Oyun Programı' — week null birakildi"
+   ]
+  },
+  {
+   "week": null,
    "name": "17. Oyun Programı",
    "season": "2026/2027",
    "game_round_id": 1544,
    "close_date": "2026-11-24 20:40",
    "is_published": true,
-   "payout": null,
+   "payout": {
+    "currency": "TRY",
+    "tiers": [
+     {
+      "correct": 15,
+      "winners": 51,
+      "prize": 541488.07
+     },
+     {
+      "correct": 14,
+      "winners": 1237,
+      "prize": 8929.95
+     },
+     {
+      "correct": 13,
+      "winners": 13787,
+      "prize": 756.7
+     },
+     {
+      "correct": 12,
+      "winners": 92035,
+      "prize": 133.35
+     }
+    ],
+    "description": "Tebrikler",
+    "close_date": "2026-11-24 20:40"
+   },
    "bulletin_image": {
     "name": "1001576834-xsrsupj8.jpg",
     "url": "https://webapi.sportoto.gov.tr/image/1001576834-xsrsupj8.jpg"
