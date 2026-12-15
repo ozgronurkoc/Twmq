@@ -1,17 +1,17 @@
 {
-  "taken_at": "2026-12-07 18:42",
+  "taken_at": "2026-12-15 00:51",
   "source": "sportsbookv2.iddaa.com/sportsbook/events — ACIK bulten, gecmis yok",
-  "bulletin_version": 1796668947007,
-  "football_events": 263,
-  "with_1x2": 252,
-  "dropped": 11,
-  "with_league_label": 252,
-  "avg_margin_pct": 19.73,
+  "bulletin_version": 1797295889957,
+  "football_events": 177,
+  "with_1x2": 159,
+  "dropped": 18,
+  "with_league_label": 159,
+  "avg_margin_pct": 20.7,
   "birikimli": {
-    "snapshot": 16,
-    "satir": 4330,
-    "avg_margin_pct": 17.34,
-    "median_margin_pct": 17.63
+    "snapshot": 17,
+    "satir": 4489,
+    "avg_margin_pct": 17.46,
+    "median_margin_pct": 17.67
   },
   "snapshots": [
     "iddaa_2026-08-16.csv",
@@ -29,7 +29,8 @@
     "iddaa_2026-11-16.csv",
     "iddaa_2026-11-23.csv",
     "iddaa_2026-11-30.csv",
-    "iddaa_2026-12-07.csv"
+    "iddaa_2026-12-07.csv",
+    "iddaa_2026-12-15.csv"
   ],
   "note": "Tek snapshot analize yetmez; deger haftalik birikimle olusur. Gecmis iddaa orani hicbir kaynakta yayinlanmadigi icin bu arsiv ancak ileriye donuk buyur. Belgede anilacak marj `birikimli` blogundan okunur; `avg_margin_pct` tek kosumun ciktisidir."
 }
