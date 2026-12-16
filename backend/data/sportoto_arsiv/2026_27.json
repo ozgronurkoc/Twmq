@@ -2,14 +2,14 @@
  "meta": {
   "season": "2026/2027",
   "season_key": "2026_27",
-  "weeks": 21,
-  "weeks_with_payout": 20,
+  "weeks": 23,
+  "weeks_with_payout": 22,
   "source": "sportoto.gov.tr resmi arsivi (webapi.sportoto.gov.tr) — RESMI KAYNAK",
   "source_endpoints": [
    "GET /api/GameRound",
    "GET /api/GameResult/GetGameResultByGameRoundId?id=<gameRoundId>"
   ],
-  "fetched_at": "2026-12-08 19:25",
+  "fetched_at": "2026-12-16 02:52",
   "contains": "hafta kaydi + IKRAMIYE tablosu",
   "close_date_note": "`close_date` KUPON KAPANISIDIR, haftanin bitisi degil. Olculdu: 2025/26'nin 41 haftasinin 41'inde bu tarih haftanin ILK macinin gunune esit. `st_history_2025_26.json`in ayni adli alani ise haftanin SON macina denk duser ve 1-4 gun sonradir; iki alan celismiyor, farkli seyleri olcuyor.",
   "does_not_contain": "15 maclik liste ve 1/0/2 dizisi YOK — resmi ucta mac listesi yalnizca bulten GORSELI olarak var (bulletin_image). Kupon dizisi icin st_history veri setine bakilir."
@@ -311,12 +311,96 @@
   },
   {
    "week": null,
+   "name": "23. Oyun Programı",
+   "season": "2026/2027",
+   "game_round_id": 1550,
+   "close_date": "2026-12-18 19:55",
+   "is_published": true,
+   "payout": null,
+   "bulletin_image": {
+    "name": "1001629140-pungism3.jpg",
+    "url": "https://webapi.sportoto.gov.tr/image/1001629140-pungism3.jpg"
+   },
+   "data_warnings": [
+    "hafta numarasi ad'dan cikarilamadi: '23. Oyun Programı' — week null birakildi"
+   ]
+  },
+  {
+   "week": null,
+   "name": "22. Oyun Programı",
+   "season": "2026/2027",
+   "game_round_id": 1549,
+   "close_date": "2026-12-11 19:55",
+   "is_published": true,
+   "payout": {
+    "currency": "TRY",
+    "tiers": [
+     {
+      "correct": 15,
+      "winners": 56,
+      "prize": 3008700.48
+     },
+     {
+      "correct": 14,
+      "winners": 1229,
+      "prize": 24439.89
+     },
+     {
+      "correct": 13,
+      "winners": 14130,
+      "prize": 2007.63
+     },
+     {
+      "correct": 12,
+      "winners": 101015,
+      "prize": 330.38
+     }
+    ],
+    "description": "Tebrikler",
+    "close_date": "2026-12-11 19:55"
+   },
+   "bulletin_image": {
+    "name": "spor-toto-listesi-22-hafta-r9kdsfa8.jpg",
+    "url": "https://webapi.sportoto.gov.tr/image/spor-toto-listesi-22-hafta-r9kdsfa8.jpg"
+   },
+   "data_warnings": [
+    "hafta numarasi ad'dan cikarilamadi: '22. Oyun Programı' — week null birakildi"
+   ]
+  },
+  {
+   "week": null,
    "name": "21. Oyun Programı",
    "season": "2026/2027",
    "game_round_id": 1548,
    "close_date": "2026-12-08 22:55",
    "is_published": true,
-   "payout": null,
+   "payout": {
+    "currency": "TRY",
+    "tiers": [
+     {
+      "correct": 15,
+      "winners": 0,
+      "prize": 93395659.54
+     },
+     {
+      "correct": 14,
+      "winners": 11,
+      "prize": 1737145.54
+     },
+     {
+      "correct": 13,
+      "winners": 323,
+      "prize": 55873.1
+     },
+     {
+      "correct": 12,
+      "winners": 3246,
+      "prize": 6540.9
+     }
+    ],
+    "description": "Tebrikler",
+    "close_date": "2026-12-08 22:55"
+   },
    "bulletin_image": {
     "name": "1001620275-btpn9nhx.jpg",
     "url": "https://webapi.sportoto.gov.tr/image/1001620275-btpn9nhx.jpg"
